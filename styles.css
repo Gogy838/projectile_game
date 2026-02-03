@@ -1,0 +1,35 @@
+body {
+    font-family: "Comic Sans MS", sans-serif;
+    text-align: center;
+    background: #FFF0F5;
+    color: #333;
+}
+
+h1 {
+    color: #FF5252;
+}
+
+.controls {
+    margin: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #FF5252;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.results p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+canvas {
+    border: 2px solid #1976D2;
+    background: #E1F5FE;
+    display: block;
+    margin: 20px auto;
+}
